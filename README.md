@@ -69,8 +69,6 @@ pip install numpy pandas scipy matplotlib
 clusterHiePEARSON.py
 ```
 
-Replace `script_name.py` with the name of the script in this repository, after adjusting the paths in the configuration block.
-
 ## License
 
 See the `LICENSE` file.
